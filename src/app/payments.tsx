@@ -23,7 +23,8 @@ export default function Payments() {
         }),
       });
 
-      const data = await response.json();
+      const data = await response.json();npm install express
+npm install -D @types/express
 
       if (!response.ok) {
         throw new Error(data.error || "Payment failed.");
