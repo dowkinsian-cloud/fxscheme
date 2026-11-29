@@ -23,7 +23,13 @@ export default function Payments() {
         }),
       });
 
-      const data = await response.json();npm install express
+      const data = await response.json();npm install expressimport express from "express";
+import mpesaRouter from "./mpesa";
+
+const app = express();
+
+app.use(express.json());
+app.use("/api/mpesa", mpesaRouter);
 npm install -D @types/express
 
       if (!response.ok) {
