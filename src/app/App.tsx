@@ -15,7 +15,7 @@ import i18nInstance from './i18n';
 import './app-root.scss';
 
 const Layout = lazy(() => import('../components/layout'));
-const AppRoot = lazy(() => import('./app-root'));
+const AppRoot = lazy(() => import('./app-root'));import {356eh0DViVJm6icMAMMwg } from "./lib/deriv";
 import React, { useState } from "react";
 import "./App.css";
 
