@@ -1,0 +1,14 @@
+
+MPESA_CONSUMER_KEY=NWd8OC3imMafMYN4ClmEFqk8EIxAFwsK6A2Cswe5AYHtkcTu
+MPESA_CONSUMER_SECRET=KIN5YzUPOlzWVrCSGFxCGC6iTSHDu6rHtVxLGZYQnFkmrUP0sEaGtYdNr2F6YUy4
+MPESA_PASSKEY=7ff56fe7eb845a2a1320559c2c5441285cf0bfb38b78cb97a5e34c354cd53bf9
+MPESA_SHORTCODE=1957102
+MPESA_ENV=https://fxscheme-api.vercel.app/api/mpesa/callback
+MPESA_CALLBACK_URL=https://fxscheme-api.vercel.app/api/mpesa/callback
+USD_KES_RATE=const USD_TO_KES_RATE = 130.581;
+
+function usdToKes(usd: number): number {
+  return Math.round(usd * USD_TO_KES_RATE);
+usdToKes(5);     // KSh 653
+usdToKes(100);   // KSh 13,058
+usdToKes(10000); // KSh 1,305,810
