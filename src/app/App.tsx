@@ -15,7 +15,17 @@ import i18nInstance from './i18n';
 import './app-root.scss';
 
 const Layout = lazy(() => import('../components/layout'));
-const AppRoot = lazy(() => import('./app-root'));import {356eh0DViVJm6icMAMMwg } from "./lib/deriv";
+const AppRoot = lazy(() => import('./app-root'));import<button
+  onClick={() => {
+    const socket = connectToDeriv();
+
+    socket.onopen = () => {
+      alert("Connected to Deriv!");
+    };
+  }}
+>
+  Connect to Deriv
+</button> {356eh0DViVJm6icMAMMwg } from "./lib/deriv";
 import React, { useState } from "react";
 import "./App.css";
 
@@ -418,3 +428,14 @@ function App() {
 }
 
 export default App;
+<button
+  onClick={() => {
+    const socket = connectToDeriv(356eh0DViVJm6icMAMMwg);
+
+    socket.onopen = () => { deriv id 356eh0DViVJm6icMAMMwg} 
+      alert("Connected to Deriv!");
+    };
+  }}
+>
+  Connect to Deriv
+</button>356eh0DViVJm6icMAMMwg
