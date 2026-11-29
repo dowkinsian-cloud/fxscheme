@@ -19,7 +19,7 @@ const ErrorComponentWrapper = observer(() => {
 
     if (!common.error) return null;
 
-    return (
+    return (import { connectToDeriv } from "../lib/deriv";
         <ErrorComponent
             header={common.error?.header}
             message={common.error?.message}
