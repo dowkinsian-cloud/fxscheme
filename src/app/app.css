@@ -1,0 +1,429 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+  color: #191c25;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  max-width: 1200px;
+  min-height: 100vh;
+  margin: auto;
+  padding-bottom: 85px;
+}
+
+.topbar {
+  background: #191c25;
+  color: white;
+  padding: 22px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: #ff405d;
+}
+
+.top-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.top-actions button {
+  color: white;
+  background: #292d38;
+  border: 0;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.account-switch {
+  background: #191c25;
+  padding: 0 20px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.account-switch button {
+  border: 0;
+  color: #ddd;
+  background: #252934;
+  padding: 12px 30px;
+  border-radius: 30px;
+}
+
+.account-switch .selected {
+  background: #444955;
+  color: white;
+}
+
+main {
+  padding: 20px;
+}
+
+.welcome {
+  margin-bottom: 22px;
+}
+
+h1 {
+  font-size: 26px;
+  margin: 10px 0;
+}
+
+h2 {
+  font-size: 21px;
+  margin: 0 0 18px;
+}
+
+.muted {
+  color: #858a95;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.account-card {
+  background: #191c25;
+  color: white;
+  border-radius: 0 0 30px 30px;
+  padding: 25px;
+  margin: -20px -20px 30px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.status {
+  color: #9cabbc;
+  font-size: 12px;
+}
+
+.quick-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.quick-actions button {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.circle {
+  width: 65px;
+  height: 65px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+}
+
+.quick-actions button:first-child .circle {
+  background: #ff405d;
+  border-color: #ff405d;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.account-grid,
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.account-tile,
+.market-card {
+  background: #e9eaed;
+  border: 0;
+  border-radius: 22px;
+  padding: 20px;
+  text-align: left;
+  color: #191c25;
+  min-width: 0;
+}
+
+.account-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tile-icon {
+  background: #ff405d;
+  color: white;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.market-card {
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.market-card strong {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.market-card b {
+  font-size: 21px;
+}
+
+.candles {
+  color: #149f9b;
+  font-size: 27px;
+}
+
+.positive {
+  color: #19ad91;
+  font-weight: bold;
+}
+
+.negative {
+  color: #d52e60;
+  font-weight: bold;
+}
+
+.market-card small {
+  color: #858a95;
+  font-weight: normal;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.explore-grid button {
+  border: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.explore-grid span {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9eaed;
+  color: #ff405d;
+  font-size: 28px;
+}
+
+.panel {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.panel label {
+  display: block;
+  font-size: 14px;
+  margin: 18px 0 8px;
+}
+
+.panel input,
+.panel select {
+  width: 100%;
+  border: 1px solid #ddd;
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  color: #191c25;
+}
+
+.chart-placeholder {
+  height: 250px;
+  background: #191c25;
+  border-radius: 15px;
+  color: white;
+  margin: 20px 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chart-lines {
+  color: #20b89c;
+  font-size: 40px;
+}
+
+.trade-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.trade-actions button {
+  flex: 1;
+  padding: 15px;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+}
+
+.buy {
+  background: #16a085;
+}
+
+.sell {
+  background: #e83e5b;
+}
+
+.bot-tabs,
+.portfolio-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+.bot-tabs button,
+.portfolio-tabs button {
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  white-space: nowrap;
+  background: #e9eaed;
+}
+
+.bot-tabs .active {
+  background: #ff405d;
+  color: white;
+}
+
+.block {
+  background: #14576d;
+  color: white;
+  border-radius: 10px;
+  padding: 18px;
+  margin-top: 15px;
+}
+
+.block p {
+  color: #d7e8ee;
+  font-size: 14px;
+}
+
+.run-button {
+  width: 100%;
+  background: #3679ee;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.portfolio-header {
+  background: #191c25;
+  color: white;
+  margin: -20px -20px 20px;
+  padding: 30px 25px;
+  border-radius: 0 0 30px 30px;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  border-top: 1px solid #eee;
+}
+
+.bottom-nav button {
+  border: 0;
+  background: transparent;
+  color: #777b84;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.bottom-nav span {
+  font-size: 24px;
+}
+
+.bottom-nav .nav-active {
+  color: #ff405d;
+}
+
+@media (min-width: 800px) {
+  .app {
+    padding-bottom: 30px;
+  }
+
+  .bottom-nav {
+    position: static;
+    border-top: 1px solid #ddd;
+  }
+
+  .market-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .account-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  main {
+    padding: 35px;
+  }
+}
